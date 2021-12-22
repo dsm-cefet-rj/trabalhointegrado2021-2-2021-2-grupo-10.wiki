@@ -23,3 +23,5 @@ Levantamos 10 principais casos de uso:
 - Comentário sobre contratante/prestador (1 caso de uso) (C); "Emmanuel"
 - Manutenção do cartão de crédito (4 casos de uso) (CRUD); "LUCAS"
 - Pagamento (2 caso de uso) (CR); "LUCAS"
+
+### Matriz CRUD 
