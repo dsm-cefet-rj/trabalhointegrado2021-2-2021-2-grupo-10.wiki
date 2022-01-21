@@ -1,12 +1,15 @@
 ## Sumário Executivo:
-Esta página tem o objetivo de descrever o projeto, suas
+Esta página tem o objetivo de descrever o projeto, suas características e análises.
 
 ### Sobre o projeto:
-Negócio Fechado é um software para web desenvolvido na disciplina de PSW, no CEFET/RJ, que beneficiaria as partes interessadas em serviços da categoria freelancer: os Contratantes, aqueles que precisam de um serviço, e os Prestadores, aqueles que prestam serviço, sendo assim um software de online outsourcing.
+Negócio Fechado é um software para web desenvolvido na disciplina de PSW, no CEFET/RJ, que beneficiaria as partes interessadas em serviços da categoria freelancer. O site fará o anúncio de prestadores de serviço, para contratantes desse serviço acessarem com comodidade e rapidez os serviços, sendo assim um software de online outsourcing.
+
+
+## Análise de viabilidade:
 
 ### Valor presente líquido:
 
-O VPL do projeto foi calculado tendo como base o levantamento das receitas (oriundas das** propagandas no site** e da **comissão** que o negócio recebe de cada negócio fechado, no valor de **15%** de cada contrato) e das despesas (levantadas como o pagamento para a manutenção do site, como os custos do domínio, a equipe de funcionários responsáveis pelo site e o servidor que o site estará alocado). Esses valores foram distribuídos pelo período de 24 meses.
+O VPL do projeto foi calculado tendo como base o levantamento das receitas (oriundas das **propagandas feitas no site** e da **comissão** que o negócio recebe de cada negócio fechado, no valor de **15%** de cada contrato) e das despesas (levantadas como o pagamento para a manutenção do site, como os custos do domínio, a equipe de funcionários responsáveis pelo site e o servidor que o site estará alocado). Esses valores foram distribuídos pelo período de 24 meses.
 
 | PERÍODO | RECEITA |  DESPESA  | 
 | ------------------- | ------------------- | ------------------- | 
