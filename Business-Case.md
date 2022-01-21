@@ -4,12 +4,9 @@ Esta página tem o objetivo de descrever o projeto, suas
 ### Sobre o projeto:
 Negócio Fechado é um software para web desenvolvido na disciplina de PSW, no CEFET/RJ, que beneficiaria as partes interessadas em serviços da categoria freelancer: os Contratantes, aqueles que precisam de um serviço, e os Prestadores, aqueles que prestam serviço, sendo assim um software de online outsourcing.
 
-
-O projeto possui um VPL de R$14.292,57, terá um período de Retorno de 9 meses e possui um Índice benefício-Custo de aproximadamente 1,14666.
-
 ### Valor presente líquido:
 
-O VPL do projeto foi calculado tendo como base as seguintes informações
+O VPL do projeto foi calculado tendo como base o levantamento das receitas (oriundas das** propagandas no site** e da **comissão** que o negócio recebe de cada negócio fechado, no valor de **15%** de cada contrato) e das despesas (levantadas como o pagamento para a manutenção do site, como os custos do domínio, a equipe de funcionários responsáveis pelo site e o servidor que o site estará alocado). Esses valores foram distribuídos pelo período de 24 meses.
 
 | PERÍODO | RECEITA |  DESPESA  | 
 | ------------------- | ------------------- | ------------------- | 
@@ -37,10 +34,14 @@ O VPL do projeto foi calculado tendo como base as seguintes informações
 | 23 |  Célula de conteúdo | Célula de conteúdo | 
 | 24 |  Célula de conteúdo | Célula de conteúdo |
 
-Benefícios:
+### Período de retorno:
+
+### Índice benefício custo:
+
+### Benefícios:
 O projeto tem potencial de ajudar diversos profissionais a encontrar um serviço para realizar (geração de emprego)
 As empresas se beneficiarão de aumento da eficiência com baixo custo, especialmente em empresas que não trabalham especificamente com a tecnologia
 
-Riscos:
+### Riscos:
 Como será um software novo poderá ter problemas adquirindo novos clientes, tanto para prestar serviços como para disponibilizá-los.
 O mercado de outsourcing no Brasil está em crescimento constante, então há riscos devido a concorrência com outras empresas.
