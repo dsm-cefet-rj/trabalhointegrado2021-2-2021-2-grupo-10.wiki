@@ -6,6 +6,7 @@ Negócio Fechado é um software para web desenvolvido na disciplina de PSW, no C
 
 
 ## Análise de viabilidade:
+Primeiramente, para analisar a viabilidade financeira, foram levantados os custos fixos do projeto a começar pela equipe. 
 
 ### Valor presente líquido:
 
