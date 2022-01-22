@@ -6,11 +6,19 @@ Negócio Fechado é um software para web desenvolvido na disciplina de PSW, no C
 
 
 ## Análise de viabilidade:
-Primeiramente, para analisar a viabilidade financeira, foram levantados os custos fixos do projeto a começar pela equipe. 
+Para analisar a viabilidade e indicadores financeiros, consideramos os seguintes valores como premissas:
+O projeto terá duração total de 4 meses;
+A equipe é composta por dois gerentes e três desenvolvedores. 
+Os gerentes receberão pelo trabalho que executarão R$3000,00 por mês, considerando que o salário médio de um gerente é de R$ 9000,00 e que a PMI recomenda que cada gerente para manter sua eficiência deve executar até 3 projetos ao mesmo tempo. 
+Os desenvolvedores receberão aproximadamente R$1200,00 por mês, considerando o salário médio para desenvolvedores estagiários.
+Portanto, o custo de desenvolvimento é de 26.400,00.
+
+Após levantar os custos do projeto, foram calculadas as receitas (oriundas das **propagandas feitas no site** e da **comissão** que o negócio recebe de cada negócio fechado, no valor de **15%** de cada contrato) e as despesas (levantadas como o pagamento para a manutenção do site, como os custos do domínio, a equipe de funcionários responsáveis pelo site e o servidor que o site estará alocado) que o site terá pelos próximos 24 meses.
+
+A taxa de juros base é 9,25% a.a. , de 20/12/2021.
 
 ### Valor presente líquido:
-
-O VPL do projeto foi calculado tendo como base o levantamento das receitas (oriundas das **propagandas feitas no site** e da **comissão** que o negócio recebe de cada negócio fechado, no valor de **15%** de cada contrato) e das despesas (levantadas como o pagamento para a manutenção do site, como os custos do domínio, a equipe de funcionários responsáveis pelo site e o servidor que o site estará alocado). Esses valores foram distribuídos pelo período de 24 meses.
+Após o levantamento das receitas e despesas, foi possível calcular os indicadores como o VPL (Valor Presente líquido
 
 | PERÍODO | RECEITA |  DESPESA  | 
 | ------------------- | ------------------- | ------------------- | 
