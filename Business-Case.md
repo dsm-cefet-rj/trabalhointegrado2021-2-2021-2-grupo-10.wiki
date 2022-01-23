@@ -42,8 +42,10 @@ Após aferir os custos, encontrou-se um VPL de R$ 168.537,16.
 O período de retorno para o investimento inicial foi aferido para 5 meses após o início do projeto.
 
 ### Índice benefício custo: 
-**2,00856171**
+O IBC encontrado foi de **2,00856171**
 
+### Custo de aquisição do cliente: 
+O CAC no primeiro trimestre será de R$ 28,80. No fim dos 24 meses, será de R$48,00.
 
 ### Benefícios:
 * O site será um facilitador, ajudando os contratantes encontrarem profissionais com facilidade para os serviço necessário.
