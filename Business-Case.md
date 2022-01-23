@@ -16,37 +16,42 @@ A taxa de juros base é 9,25% a.a. , de 20/12/2021.
 | 3 |   3.300,00 |  -2400,00 |
 | 4 |  2.500,00 |  -2400,00 |
 | 5 |   3.600,00  |  -2400,00|
-| 6 |   3.800,00 
- |  -2400,00|
-| 7 |   3.800,00 
- |  -2400,00 |
-| 8 |   4.200,00 
- |  -2400,00 |
-| 9 |  Célula de conteúdo |  -2400,00 |
-| 10 |  Célula de conteúdo |  -2400,00 |
-| 11 |  Célula de conteúdo |  -2400,00 |
-| 12 |  Célula de conteúdo |  -2400,00 |
-| 13 |  Célula de conteúdo |  -2400,00 |
-| 14 |  Célula de conteúdo |  -2400,00 |
-| 15 |  Célula de conteúdo |  -2400,00 |
-| 16 |  Célula de conteúdo |  -2400,00 |
-| 17 |  Célula de conteúdo |  -2400,00 |
-| 18 |  Célula de conteúdo |  -2400,00 |
-| 19 |  Célula de conteúdo |  -2400,00 |
-| 20 |  Célula de conteúdo |  -2400,00 |
-| 21 |  Célula de conteúdo |  -2400,00 |
-| 22 |  Célula de conteúdo |  -2400,00 |
-| 23 |  Célula de conteúdo |  -2400,00 | 
-| 24 |  Célula de conteúdo |  -2400,00 |
+| 6 |   3.800,00  |  -2400,00|
+| 7 |   3.800,00  |  -2400,00 |
+| 8 |   4.200,00  |  -2400,00 |
+| 9 |   4.100,00  |  -2400,00 |
+| 10 |   4.300,00   |  -2400,00 |
+| 11 |   4.700,00  |  -2400,00 |
+| 12 |   4.700,00  |  -2400,00 |
+| 13 |   5.000,00 |  -2400,00 |
+| 14 |   5.700,00 |  -2400,00 |
+| 15 |   5.300,00  |  -2400,00 |
+| 16 |   5.700,00 |  -2400,00 |
+| 17 |   5.800,00 |  -2400,00 |
+| 18 |   6.400,00 |  -2400,00 |
+| 19 |  6.100,00 |  -2400,00 |
+| 20 |   6.400,00  |  -2400,00 |
+| 21 |   6.300,00 |  -2400,00 |
+| 22 |   6.300,00 |  -2400,00 |
+| 23 |   6.400,00 |  -2400,00 | 
+| 24 |  6.700,00  |  -2400,00 |
+
+Após aferir os custos, encontrou-se um VPL de R$ 168.537,16. 
 
 ### Período de retorno:
+O período de retorno para o investimento inicial foi aferido para 5 meses após o início do projeto.
 
-### Índice benefício custo:
+### Índice benefício custo: 2,00856171
+
 
 ### Benefícios:
-O projeto tem potencial de ajudar diversos profissionais a encontrar um serviço para realizar (geração de emprego)
-As empresas se beneficiarão de aumento da eficiência com baixo custo, especialmente em empresas que não trabalham especificamente com a tecnologia
+* O site será um facilitador, ajudando os contratantes encontrarem profissionais com facilidade para os serviço necessário.
+* O projeto tem potencial de ajudar diversos profissionais a encontrar um serviço para realizar (geração de emprego)
+* As empresas se beneficiarão de aumento da eficiência com baixo custo, especialmente em empresas que não trabalham especificamente com a tecnologia
 
 ### Riscos:
-Como será um software novo poderá ter problemas adquirindo novos clientes, tanto para prestar serviços como para disponibilizá-los.
-O mercado de outsourcing no Brasil está em crescimento constante, então há riscos devido a concorrência com outras empresas.
+* Como será um software novo poderá ter problemas adquirindo novos clientes, tanto para prestar serviços como para disponibilizá-los.
+* O mercado de outsourcing no Brasil está em crescimento constante, então há riscos devido a concorrência com outras empresas.
+* O fato de existir vários concorrentes bem firmados no mercado, como o 99Freelas.
+* O risco dos desenvolvedores abandonarem o projeto;
+
