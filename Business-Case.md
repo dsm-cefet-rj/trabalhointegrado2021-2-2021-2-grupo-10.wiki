@@ -41,7 +41,8 @@ Após aferir os custos, encontrou-se um VPL de R$ 168.537,16.
 ### Período de retorno:
 O período de retorno para o investimento inicial foi aferido para 5 meses após o início do projeto.
 
-### Índice benefício custo: 2,00856171
+### Índice benefício custo: 
+**2,00856171**
 
 
 ### Benefícios:
