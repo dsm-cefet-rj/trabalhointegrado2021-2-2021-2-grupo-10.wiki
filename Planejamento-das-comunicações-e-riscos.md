@@ -5,4 +5,5 @@
 * Haverá uma reunião semanal entre a gerência e os desenvolvedores para entregas, às sextas feiras de tarde, para recebimento de feedbacks e orientações.
 
 ### Riscos:
-![](file:///C:/Users/User/Pictures/Captura%20de%20tela%202022-01-31%20155552.jpg)
+
+![](https://github.com/simaogm/Imagens/blob/main/Captura%20de%20tela%202022-01-31%20155552.jpg)
